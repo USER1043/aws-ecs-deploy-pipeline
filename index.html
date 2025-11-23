@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AWS ECS Deployment Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <nav class="w-full bg-white shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+          <div class="flex-shrink-0 flex items-center">
+            <i class="fa-brands fa-aws text-orange-500 text-3xl mr-2"></i>
+            <span class="font-bold text-xl tracking-tight text-gray-900"
+              >CloudDeploy<span class="text-blue-600">Demo</span></span
+            >
+          </div>
+          <div class="flex space-x-4">
+            <a
+              href="#"
+              class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium"
+              >Docs</a
+            >
+            <a
+              href="#"
+              class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700"
+              >View on GitHub</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="relative overflow-hidden bg-white pt-16 pb-32 space-y-24">
+      <div class="relative">
+        <div
+          class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
+        >
+          <div
+            class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0"
+          >
+            <div>
+              <span
+                class="h-12 w-12 rounded-md flex items-center justify-center bg-green-100"
+              >
+                <i class="fa-solid fa-check text-green-600 text-xl"></i>
+              </span>
+            </div>
+            <div class="mt-6">
+              <h2 class="text-3xl font-extrabold tracking-tight text-gray-900">
+                Container Successfully Deployed
+              </h2>
+              <p class="mt-4 text-lg text-gray-500">
+                If you are seeing this page, the CI/CD pipeline has successfully
+                built the Docker image, pushed it to Amazon ECR, and deployed it
+                to an ECS Fargate cluster.
+              </p>
+              <div class="mt-6">
+                <a
+                  href="#"
+                  class="inline-flex px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700"
+                >
+                  View Build Logs
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 sm:mt-16 lg:mt-0">
+            <div
+              class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full"
+            >
+              <div
+                class="bg-gray-100 rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 p-8 h-full flex flex-col justify-center"
+              >
+                <div class="flex items-center space-x-4 mb-6">
+                  <div class="h-3 w-3 bg-red-500 rounded-full"></div>
+                  <div class="h-3 w-3 bg-yellow-500 rounded-full"></div>
+                  <div class="h-3 w-3 bg-green-500 rounded-full"></div>
+                </div>
+                <code class="text-sm text-gray-800 font-mono">
+                  <span class="text-blue-600">user@aws-pipeline</span>:
+                  <span class="text-pink-500">~</span>$ docker ps<br />
+                  CONTAINER
+                  ID&nbsp;&nbsp;IMAGE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STATUS<br />
+                  a1b2c3d4e5f6&nbsp;&nbsp;ecs-demo:latest&nbsp;&nbsp;<span
+                    class="text-green-600"
+                    >Up 2 minutes</span
+                  ><br />
+                  <br />
+                  <span class="text-blue-600">user@aws-pipeline</span>:
+                  <span class="text-pink-500">~</span>$ echo "System
+                  Operational"<br />
+                  System Operational
+                </code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center">
+          <p
+            class="text-base text-blue-600 font-semibold tracking-wide uppercase"
+          >
+            Infrastructure
+          </p>
+          <h3
+            class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl"
+          >
+            How this project works
+          </h3>
+          <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+            A fully automated deployment pipeline utilizing AWS Cloud Native
+            services.
+          </p>
+        </div>
+
+        <div class="mt-10">
+          <dl
+            class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10"
+          >
+            <div class="relative">
+              <dt>
+                <div
+                  class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white"
+                >
+                  <i class="fa-brands fa-docker text-2xl"></i>
+                </div>
+                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">
+                  Dockerized Application
+                </p>
+              </dt>
+              <dd class="mt-2 ml-16 text-base text-gray-500">
+                The application is containerized using a lightweight Node.js
+                Alpine image, ensuring consistency across development and
+                production environments.
+              </dd>
+            </div>
+
+            <div class="relative">
+              <dt>
+                <div
+                  class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-orange-500 text-white"
+                >
+                  <i class="fa-solid fa-hammer text-xl"></i>
+                </div>
+                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">
+                  AWS CodeBuild
+                </p>
+              </dt>
+              <dd class="mt-2 ml-16 text-base text-gray-500">
+                CodeBuild compiles source code, builds the Docker image, and
+                pushes the artifacts to the registry based on the
+                <code>buildspec.yml</code> configuration.
+              </dd>
+            </div>
+
+            <div class="relative">
+              <dt>
+                <div
+                  class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-purple-600 text-white"
+                >
+                  <i class="fa-solid fa-server text-xl"></i>
+                </div>
+                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">
+                  Amazon ECS
+                </p>
+              </dt>
+              <dd class="mt-2 ml-16 text-base text-gray-500">
+                The container is orchestrated by ECS using the Fargate launch
+                type, removing the need to manage underlying EC2 instances.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-white border-t border-gray-200 mt-12">
+      <div
+        class="max-w-7xl mx-auto py-12 px-4 sm:px-6 md:flex md:items-center md:justify-between lg:px-8"
+      >
+        <div class="mt-8 md:mt-0 md:order-1">
+          <p class="text-center text-base text-gray-400">
+            &copy; 2025 Prajan Karthik. Deployed on AWS.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
